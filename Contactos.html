@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina web</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+<div class="contenedor">
+    
+    <div class="titulo">
+        <img src="imagenes/banner.jpg" usemap="#mapa">
+        <map name="mapa">
+           <area shape="rect" coords="0,0,250,150" href="http://127.0.0.1:5500/Turismo.html">
+            <area shape="rect" coords="300,0,500,150" href="http://127.0.0.1:5500/Cultura.html">
+            <area shape="rect" coords="600,0,1000,150" href="http://127.0.0.1:5500/Gastronomia.html">
+        </map>
+    </div>
+    <div class="menu">
+        <ul class="lista">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="Turismo.html">Turismo</a></li>
+            <li><a href="Cultura.html">Cultura</a></li>
+            <li><a href="Gastronomia.html">Gastronomía</a></li>
+            <li><a href="Contactos.html">Contactos</a></li>
+        </ul>
+    </div>
+    <div class="bienvenida"> 
+       
+    </div>
+    <div class=información>
+    <p>CONTACTOS</p>
+    <form id="Formulario">
+        <label>Nombre</label>
+       <input type="text"id="Nombre" required>
+       <br>
+       <br>
+       <label>Correo electrónico</label>
+        <input type="email" id="GMAIL" required>
+        <br>
+        <br>
+        <label>Asunto:</label>
+        <input type="text" id="asunto" required>
+        <br>
+        <br>
+        <label>Mensaje</label>
+        <textarea id="mensaje" rows="5" required></textarea>
+        <br>
+        <br>
+        <button type="submit"> Enviar</button>
+        <br>
+        <br>
+        <button type="reset">Borrar</button>
+
+    </form>
+    
+    </div>
+
+    <div class="pie">
+        <img src="imagenes/piee.jpg" usemap="#mapa">
+    </div>
+</div>
+    
+</body>
+</html>|
